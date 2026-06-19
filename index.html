@@ -1,0 +1,280 @@
+
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meldem Luxury Hotel | Resmi Web Sitesi</title>
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <div class="logo">MELDEM HOTEL</div>
+        <ul class="nav-links">
+            <li><a href="#home">Ana Sayfa</a></li>
+            <li><a href="#about">Hakkımızda</a></li>
+            <li><a href="#rooms">Odalar</a></li>
+            <li><a href="#contact">İletişim</a></li>
+             
+        </ul>
+    </nav>
+    
+
+    
+    <header id="home" class="hero">
+        <div class="hero-content"><br><br>
+            <h3>PRESTİJ VE KONFOR</h3><br><br><br><br><br><br><br><br>
+            
+            <p>Şehrin kalbinde, beş yıldızlı bir rüya deneyimi.</p>
+            
+            <a href="#rooms" class="btn-gold">Odaları Keşfet</a><br><br><br>
+        </div>
+    </header>
+    
+
+    
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>Zerafetin Hikayesi</h2>
+            <div class="divider"></div>
+            <div class="about-card">
+                <div class="about-image">
+                    <img src="lobi.png" alt="Meldem Hotel Lobi">
+                    <div class="about-overlay">
+                        <span class="section-label">Hakkımızda</span>
+                        <h3>Antalya’da sıcak bir konaklama deneyimi</h3>
+                        <p>Meldem Hotel, denize sıfır/doğanın içinde konumlanmış, sıcak karşılaması ve zarif tasarımıyla misafirlerine unutulmaz bir tatil sunar.</p>
+                        <p>12 modern odası, gün boyu servis, açık büfe kahvaltı ve yüksek standartlarda temizlik hizmetiyle evinizdeki rahatlığı sağlıyoruz.</p>
+                        <ul class="about-list">
+                            <li>Şehrin en iyi konumuna yakın</li>
+                            <li>Deneyimli ekip ile kişiselleştirilmiş hizmet</li>
+                            <li>Konforlu, geniş odalar ve lobi alanı</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    
+    <section id="rooms" class="rooms-section">
+        <div class="container">
+            <h2>Konaklama Seçenekleri</h2>
+            
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">Tüm Odalar</button>
+                <button class="filter-btn" data-filter="deniz">Deniz</button>
+                <button class="filter-btn" data-filter="kara">Kara</button>
+                <button class="filter-btn" data-filter="orman">Orman</button>
+            </div>
+
+            <div class="rooms-grid">
+                <div class="room-card deniz" data-room="premium-suite">
+                    <div class="room-img">
+                        <img src="deniz1.jpg" alt="Premium Suite">
+                        <div class="badge">Deniz</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Premium Suite</h3>
+                        <p>Eşsiz maviliğe karşı lüksün tadını çıkarın. Geniş oturma alanı, özel balkon ve deniz manzarasıyla unutulmaz bir konaklama deneyimi yaşayın. Modern olanaklar ve beş yıldızlı hizmetle kendinizi özel hissedin.</p>
+                    </div>
+                </div>
+
+                <div class="room-card deniz" data-room="presidential-duo">
+                    <div class="room-img">
+                        <img src="deniz3.jpg" alt="Presidential Duo">
+                        <div class="badge">Deniz</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Duo</h3>
+                        <p>İki kişilik geniş süit, deniz manzarasıyla birlikte. Geniş süit, çift kişilik konaklama ve özel oturma alanı. deniz manzarasıyla lüks bir deneyim sunar.</p>
+                    </div>
+                </div>
+
+                <div class="room-card kara" data-room="deluxe-city">
+                    <div class="room-img">
+                        <img src="kara1.jpg" alt="Deluxe City View">
+                        <div class="badge">Kara</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe City View</h3>
+                        <p>Şehrin ışıkları ve huzurlu bir atmosfer. Modern dekorasyonla şehrin enerjisini yaşayın. Şehir siluetini izlerken çalışma masası ve yüksek hızlı internet ile işlerinizi halledin. Mini bar ve rahat oturma alanıyla konforlu bir konaklama.</p>
+                    </div>
+                </div>
+
+                <div class="room-card deniz" data-room="king-presidential">
+                    <div class="room-img">
+                        <img src="deniz2.webp" alt="King Presidential">
+                        <div class="badge">Deniz</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>King Presidential</h3>
+                        <p>En üst düzey konfor, tam panoramik manzara. Deniz kıyısındaki lüks deneyim. Kraliyet yatak odası, özel oturma odası ve VIP servislerle eşsiz bir konaklama. Deniz manzarasıyla huzurlu bir ortam sunar.</p>
+                    </div>
+                </div>
+
+                <div class="room-card orman" data-room="family-suite">
+                    <div class="room-img">
+                        <img src="orman1.jpg" alt="Family Suite">
+                        <div class="badge">Orman</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Family Suite</h3>
+                        <p>"Özel havuz iskelesi, büyüleyici dağ manzarası ve loş ışıkların sıcaklığıyla, ruhunuzu dinlendirecek benzersiz bir sığınak.".</p>
+                    </div>
+                </div>
+
+                <div class="room-card deniz" data-room="ocean-panorama">
+                    <div class="room-img">
+                        <img src="deniz5.jpg" alt="Ocean Panorama">
+                        <div class="badge">Deniz</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Ocean Panorama</h3>
+                        <p>Sabah güneşiyle uyanacağınız ferah deniz manzarası. Aydınlık ve konforlu atmosfer. Deniz kenarı manzarası, büyük cam duvar ve açık ton dekor ile huzurlu bir oda. Konforlu oturma alanıyla rahatlayın.</p>
+                    </div>
+                </div>
+
+                <div class="room-card kara" data-room="executive-room">
+                    <div class="room-img">
+                        <img src="oda3.webp" alt="Executive Room">
+                        <div class="badge">Kara</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Room</h3>
+                        <p>Çalışma alanı ve şehir manzarasıyla donatılmış oda. İş seyahatleri için ideal. Geniş çalışma masası, yüksek hızlı Wi-Fi ve sessiz ortam. Rahat oturma alanıyla verimli bir konaklama sağlar.</p>
+                    </div>
+                </div>
+
+                <div class="room-card deniz" data-room="terrace-junior">
+                    <div class="room-img">
+                        <img src="deniz4.jpg" alt="Terrace Junior">
+                        <div class="badge">Deniz</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Terrace Junior</h3>
+                        <p>Özel teras ve deniz esintisiyle rahatlatıcı bir oda. Tatilinizi üst seviyeye çıkarın. Deniz esintisi, özel teras ve konforlu yatak. Rahat atmosferle dinlendirici bir konaklama deneyimi.</p>
+                    </div>
+                </div>
+
+                <div class="room-card kara" data-room="superior-deluxe">
+                    <div class="room-img">
+                        <img src="oda4.jpg" alt="Superior Deluxe">
+                        <div class="badge">Kara</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Superior Deluxe</h3>
+                        <p>Zarif dekorasyon ve sessiz konfor arayanlar için. Huzurlu bir ortam. Şehir manzarası, lüks yatak ve estetik detaylar. Genel sessizlik ve yumuşak renk paletiyle rahatlayın.</p>
+                    </div>
+                </div>
+
+                
+
+                <div class="room-card kara" data-room="city-classic">
+                    <div class="room-img">
+                        <img src="oda5.jpg" alt="City Classic">
+                        <div class="badge">Kara</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>City Classic</h3>
+                        <p>Şehrin kalbinde, klasik ve konforlu bir oda. Tüm ihtiyaçlarınız karşılanır. Klasik tasarım, merkezi konum ve rahat mobilyalar. Sessiz ortam ve konforlu bir konaklama sağlar.</p>
+                    </div>
+                </div>
+
+                <div class="room-card orman" data-room="garden-retreat">
+                    <div class="room-img">
+                        <img src="oda2.jpg" alt="Garden Retreat">
+                        <div class="badge">Orman</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Garden Retreat</h3>
+                        <p>Yeşillikler arasında huzurlu ve rahatlatıcı bir kaçış. Doğanın içinde. Bahçe manzarası, doğal hissettiren dekor ve ferahlık. Sakin ortam ve taze hava dolu bir konaklama deneyimi.</p>
+                    </div>
+                </div>
+
+                <div class="room-card deniz" data-room="royal-family">
+                    <div class="room-img">
+                        <img src="deniz6.jpg" alt="Royal Family">
+                        <div class="badge">Deniz</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Royal Family</h3>
+                        <p>Geniş aileler için premium konfor ve özel hizmet. Deniz manzarasıyla. Aile dostu genişlik, özel hizmet ve konforlu oturma alanı. Deniz manzarasıyla tatilinizi taçlandırın.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="room-detail hidden">
+                <div class="room-detail-card">
+                    <div class="detail-left">
+                        <div class="detail-gallery"></div>
+                    </div>
+                    <div class="detail-content">
+                        <span class="badge detail-badge">Oda Tipi</span>
+                        <h3 class="detail-title">Oda Başlığı</h3>
+                        <h4>Tanıtım</h4>
+                        <p class="detail-description"></p>
+                        <ul class="detail-features"></ul>
+                        <button class="detail-close">Kapat</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+   
+
+    
+    <footer id="contact">
+        <div class="footer-content-top">
+           
+            <div class="footer-contact">
+                <h3>İletişim</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i>+90 (212) 555 00 00</p><br>
+                    <p><i class="fas fa-envelope"></i> info@meldemhotel.com</p>
+                </div>
+            </div>
+            
+            <div class="location-section">
+                <div class="location-banner">
+                    
+                    <div class="location-map-area">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3190.123456789012!2d29.6!3d36.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzYuMtKwMjknMjkuNsKw!5e0!3m2!1str!2str!4v1234567890123!5m2!1str!2str" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div class="map-marker">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+
+                   
+                    <div class="location-text">
+                        <h2>Konum</h2>
+                        <p class="city">Kaş, Antalya</p>
+                        <p class="adres">Çukurbağ Yarımadası, Beyhan Cenkçi Caddesi No:15, 07580 Kaş / Antalya</p><br>
+                        <p class="adres">📍 Kaş Merkez: 3 km</p>
+                        <div class="location-coords">
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
